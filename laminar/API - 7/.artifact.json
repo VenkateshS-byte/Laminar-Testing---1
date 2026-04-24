@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "kind": "operation",
+  "protocol": "rest",
+  "slug": "API - 7",
+  "title": "API - 7",
+  "projectId": "3c61bb3d-a13d-42c1-8aee-6dd529bac8b0",
+  "artifactId": "019dbf47-1dea-7812-a412-ce20164d7390",
+  "extensions": {
+    "legacyFileId": "7d436c8c-bb93-4e23-a014-37114fec00bb"
+  }
+}
