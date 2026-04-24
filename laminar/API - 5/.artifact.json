@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "kind": "operation",
+  "protocol": "rest",
+  "slug": "New API",
+  "title": "New API",
+  "projectId": "3c61bb3d-a13d-42c1-8aee-6dd529bac8b0",
+  "artifactId": "019dbec5-8a6d-73d8-a077-4d4558b6c13d",
+  "extensions": {
+    "legacyFileId": "c73c4162-c4f1-430f-abeb-57e5488ae137"
+  }
+}
